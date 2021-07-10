@@ -1,3 +1,5 @@
+
+***
 # Welcome to the BRAVEADSAUTOCLICKER wiki! if you need help, he is the best [for it](https://api.whatsapp.com/send/?phone=50769362166&text&app_absent=0) 
 
 ## Follow me on [instagram](https://www.instagram.com/steef_gomez) and follow me on ## [youtube](https://www.youtube.com/channel/UCkbyvNwaDv4U8D4nZ_Hc6uQ)
@@ -39,3 +41,9 @@ Remember, it is a image recognition bot, you need some packages like [pyautogui]
 
 
 ***************************************************************************************************************************************************
+
+***
+a
+***
+
+***
