@@ -8,6 +8,7 @@ Just trow it on your notepad.exe (WINDOWS+S), after, save it in wherever place a
 
 Remember, it is a image recognition bot, you need some packages like [pyautogui](https://pypi.org/project/PyAutoGUI/) and another.
 
+***************************************************************************************************************************************************
 import pyautogui
 from pyautogui import *
 import time
@@ -35,3 +36,5 @@ while keyboard.is_pressed ('q') == False:
         print("brave!")
         time.sleep(0.1)
 
+
+***************************************************************************************************************************************************
